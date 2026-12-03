@@ -12,8 +12,8 @@ const readings = [
   { name: "Pothos", moisture: 64 },
 ];
 
-// The part that I fixed is the ">" since it return to much in the plants.
-// So the changed is "<" so it return to the correct to the plans.
+// The part that I fixed is the ">" since it return to less moisture what needed in the plants.
+// So the changed is "<" so it return to the correct needed to the plants.
 
 function needsWater(list) {
   return list.filter((p) => p.moisture < 30);
